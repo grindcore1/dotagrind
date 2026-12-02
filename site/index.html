@@ -1,0 +1,31 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>DotaGrind — аналитика Dota 2 на Android</title>
+<meta name="description" content="Нативное приложение для разбора Dota 2 на Android. Графики матчей, сборки участников и рейтинговая статистика героев с телефона.">
+<style>
+:root{color-scheme:dark;--bg:#101514;--sheet:#18221f;--white:#f0f7f1;--sub:#afc2b9;--green:#c0f074;--line:#354941}
+*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1rem}body{margin:0;background:var(--bg);color:var(--white);font:1rem/1.48 system-ui,sans-serif}a{color:inherit}a:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+.wrap{width:min(1140px,calc(100% - 40px));margin:auto}header{border-bottom:1px solid var(--line)}nav{display:flex;align-items:center;justify-content:space-between;gap:14px;min-height:74px}.logo{font-size:1.32rem;font-weight:850;letter-spacing:-.05em;text-decoration:none}.logo::before{content:"";display:inline-block;width:11px;height:11px;background:var(--green);margin-right:10px;transform:rotate(45deg)}nav>div{display:flex;gap:23px;font-size:.94rem}nav>div a{text-decoration:none;color:var(--sub)}
+.hero{display:grid;grid-template-columns:1.25fr 1fr;align-items:center;gap:42px;padding:70px 0 64px}h1,h2,h3,p{margin:0}.platform{display:block;color:var(--green);font-size:.93rem;font-weight:700;margin-bottom:12px}h1{font-size:clamp(3.35rem,8vw,7.3rem);line-height:.98;letter-spacing:-.08em;overflow-wrap:anywhere}h2{font-size:clamp(1.95rem,4.6vw,3rem);line-height:1.08;letter-spacing:-.048em}.hero p{color:var(--sub);font-size:1.18rem;max-width:31rem;margin-top:18px}.cta{display:inline-flex;background:var(--green);color:#15210c;text-decoration:none;font-weight:780;min-height:48px;align-items:center;padding:0 18px;border-radius:10px;margin-top:24px}.grade{font-size:.83rem;color:var(--sub);display:block;margin-top:9px}
+.preview{margin:0;background:radial-gradient(ellipse at 60% 8%,#364b32,var(--sheet) 72%);height:460px;display:grid;grid-template-columns:1fr 1fr;align-items:start;gap:13px;border:1px solid var(--line);border-radius:20px;overflow:hidden;padding:32px 18px 0}.preview img{width:100%;height:auto;border:1px solid #536a60;border-radius:14px;box-shadow:0 10px 24px #0e1714}.preview img+img{margin-top:42px}
+.section{border-top:1px solid var(--line);padding:50px 0}.grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:15px;margin-top:22px}.tile{background:var(--sheet);border:1px solid var(--line);border-radius:14px;padding:21px}.tile h3{line-height:1.18;margin-bottom:11px}.tile p,footer,.method{color:var(--sub)}.meta{margin:22px 0 13px;padding:0;list-style:none;border-top:1px solid var(--line)}.meta li{display:grid;grid-template-columns:minmax(86px,1fr) 1.45fr;gap:16px;border-bottom:1px solid var(--line);padding:12px 0}.meta li span{color:var(--sub)}footer{border-top:1px solid var(--line);padding:25px 0;font-size:.9rem}
+@media(max-width:750px){.hero{grid-template-columns:1fr;gap:28px;padding:40px 0}.preview{height:min(380px,100vw);padding:21px 16px 0}.preview img{max-width:240px;justify-self:center}.grid{grid-template-columns:1fr}.section{padding:36px 0}.hero p{font-size:1.03rem}}@media(max-width:400px){.wrap{width:calc(100% - 28px)}nav>div{gap:13px;font-size:.83rem}}
+</style>
+</head>
+<body id="top">
+<header><nav class="wrap" aria-label="Навигация"><a class="logo" href="#top">DotaGrind</a><div><a href="#features">Возможности</a><a href="#meta">Мета</a></div></nav></header>
+<main class="wrap">
+<section class="hero" aria-labelledby="main-title">
+<div><span class="platform">Для Android 8.0 и новее</span><h1 id="main-title">DotaGrind</h1><p>Разбирайте матчи Dota 2 прямо на телефоне. Проверьте динамику золота и сборки игроков, затем сравните героев для следующей рейтинговой игры.</p><a class="cta" href="dotagrind.apk" download>Скачать APK</a><span class="grade">Версия 1.2</span></div>
+<figure class="preview"><img src="home.png" alt="Главная DotaGrind с переключателем поиска и метой по позициям" width="412" height="820"><img src="match.png" alt="Разбор матча DotaGrind с диаграммой преимущества в золоте" width="412" height="820"></figure>
+</section>
+<section class="section" id="features"><h2>Что можно посмотреть</h2><div class="grid">
+<article class="tile"><h3>Игроки и матчи</h3><p>Одно поле для ника, Dota ID, SteamID64 или ID матча. В профиле видны число игр и общий винрейт, в разборе — графики золота и опыта, нетворс и сравнение урона. В карточке участника видны предметы и таланты.</p></article>
+<article class="tile"><h3>Герои по рангам</h3><p>Выберите дивизион и сортировку. В карточке героя есть способности, графики винрейта и пикрейта, стартовый закуп и базовый билд.</p></article>
+<article class="tile"><h3>Избранное офлайн</h3><p>Сохраните публичный матч и вернитесь к его показателям без подключения к сети.</p></article>
+</div></section>
+<section class="section" id="meta"><h2>Мета по позициям</h2><ul class="meta"><li><span>1 · Керри</span><strong>Monkey King</strong></li><li><span>2 · Мид</span><strong>Earthshaker</strong></li><li><span>3 · Оффлейн</span><strong>Beastmaster</strong></li><li><span>4 · Саппорт</span><strong>Nyx Assassin</strong></li><li><span>5 · Фулл-саппорт</span><strong>Dazzle</strong></li></ul><p class="method">Срез публичных рейтинговых игр высокого MMR на 2 декабря 2026 года. <a href="https://dota2protracker.com/meta">Dota2ProTracker</a>.</p></section>
+</main><footer><div class="wrap">DotaGrind · Учебный проект по мобильной разработке · <a href="https://docs.opendota.com/">OpenDota API</a></div></footer>
+</body></html>
